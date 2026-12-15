@@ -18,7 +18,9 @@ p{margin:0 0 12px;max-width:68ch}a{color:inherit}
 header{background:var(--tar);color:var(--chalk)}
 header .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;padding-block:44px;align-items:center}
 header p{color:var(--soft);font-size:17px}
-.mark{font-weight:900;border:2px solid var(--chalk);padding:2px 8px;display:inline-block;margin-bottom:22px}
+.mark{font-weight:900;border:2px solid var(--chalk);padding:2px 8px;display:inline-block}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}
+.lang{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;background:var(--chalk);color:var(--tar);font-weight:800;text-decoration:none}
 .frames{display:grid;gap:14px}
 .fr b{display:block;font-size:15px;margin-bottom:5px}.fr b span{font-weight:400;color:var(--soft)}
 .fr div{display:flex;gap:5px;align-items:end}
@@ -52,10 +54,12 @@ button{font:inherit;font-weight:800;min-height:48px;padding:10px 20px;border:0;b
 :focus-visible{outline:3px solid var(--vis);outline-offset:3px}
 .ask :focus-visible{outline-color:var(--tar)}
 textarea{width:100%;min-height:200px;margin-top:14px;font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);padding:12px}
+.fr i{white-space:nowrap}
+@media(max-width:500px){.u{display:none}}
 @media(max-width:760px){.fr b span{display:block}header .w,.two,.lead,.films{grid-template-columns:minmax(0,1fr)}.two{gap:30px}.ask ol{columns:1}.day{grid-template-columns:minmax(0,1fr);gap:8px}nav{position:static}section{padding-block:36px}}
 </style></head><body>
 <header><div class="w"><div>
-<span class="mark">CONCRETE</span>
+<div class="top"><span class="mark">CONCRETE</span><a class="lang" href="tr/" hreflang="tr" lang="tr">Türkçe</a></div>
 <h1>We want to shoot our launch in Turkey, and we need your help setting it up</h1>
 <p>Concrete is a new skincare brand for men: face wash, creams, scrubs, body wash. Real faces, hard work, bad weather. Nothing polished or pretty.</p>
 <p>We need 45 finished videos and 119 photos from three days of filming. We are bringing our own videographer and our own photographer. This page lists everything else.</p>
